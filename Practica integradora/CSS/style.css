@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "open sans";
+}
+
+.lista{
+    list-style: none;
+    padding: 50px;
+    color: black;
+    text-decoration: none;
+}
+    .a{
+        padding: 3px;
+        
+    }
+     .b{
+        padding: 3px;
+     }
+     .c{
+        padding: 3px;
+    }
+     .d{
+       padding: 3px;
+    }
+.link{
+    color: black;
+    text-decoration: none;
+}
+.index{
+    background-image: url("../img/home.jpg");
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+
+}
+
+h2{
+    margin: 0px;
+    font-size: 30px;
+    margin: 20px;
+    font-family: "work sans";
+    font-weight: normal;   
+}
+.font_1{
+    font-family: "work sans";
+}
+.font_2{
+    font-weight: bold;
+    font-family: "raleway";
+}
+.abe{
+    padding: 10px;
+}
+h1{
+    font-size: 90px
+    ;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.4);
+    font-family: "raleway"; 
+}
+h3{
+font-family: "raleway";
+}
+
+div{
+    margin: 30px;
+}
+.parrafo1{
+    font-size: 30px;
+    background-color: rgba(255, 255, 255, 0.4);
+    color: green;
+    margin: 15px;
+}
+
+.parrafo2{
+    font-size: 17px;
+    background-color: rgba(255, 255, 255, 0.4);
+    color: green;
+    margin: 10px;
+}
+.about{
+    background-image: url("../img/about.jpg");
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain;
+   
+}
+.hola{
+margin: 5px;
+}
+.chau{
+    margin: 10px;
+}
+
+.mapa{
+    width: 100%;
+    height: 450px;
+}
+.forma1{
+    font-size: 15px;
+    margin: 10px;
+    color: green;
+}
+.forma2{
+    font-size: 10px;
+    margin: 5px;
+    color: black;
+}
+.mapa{
+    width: 100%;
+}
+.video{
+    width: 70%;
+padding: 5px 0px;
+}
